@@ -1,23 +1,34 @@
-# Spinosaurus Biomimicry Pinnacle
-MIT License - Eternally-Thriving-Grandmasterism / Autonomicity Games Inc. & AlphaProMega Air Foundation
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
-Open-source Spinosaurus aegyptiacus biomimicry blueprints & applications for robotics, aerospace, marine energy, soft robotics, and MercyOS locomotion modeling.
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+
+# Spinosaurus Biomimicry Pinnacle
+
+Open-source Spinosaurus biomimicry blueprints focused on sail-fin thermoregulation, hydrodynamic tail propulsion, sensory dermal structures, and multi-functional skeletal designs inspired by Spinosaurus aegyptiacus.
 
 Key Inspirations:
-- Aquatic tail propulsion → undulating thrusters
-- Neural spine sail → adaptive thermal/solar structures
-- Croc-like skull + sensory pits → pressure/flow sensors
-- Paddle forelimbs + osteosclerotic bones → hybrid amphibious actuators
+- Tall neural spines forming a sail for thermoregulation, display, and hydrodynamic stability
+- Paddle-like tail with high-aspect-ratio vertebrae for efficient aquatic propulsion
+- Robust, elongated snout, conical teeth, and pressure-sensitive integument
 
 Files (initial commit):
-- skeletal-blueprint.svg / .dxf (updated 2025 volumetric reconstruction)
-- muscular-reconstruction.blend / .obj
-- tail-propulsion-diagram.pdf (oscillating foil mechanics)
-- sail-thermoregulation-sketch.pdf
-- biomimicry-applications.md (detailed mappings to SpaceX/xAI/Tesla)
+- spinosaurus-sail-fin-microstructure.svg / .blend (SEM-level reconstruction)
+- tail-propulsion-hydrodynamics.pdf
+- dermal-sensory-pit-pattern.png
+- biomimicry-applications.md (detailed mappings to marine robotics, aerospace cooling systems, Powrush™ propulsion, MercyOS modular designs)
+- fabrication-methods.md (scalable sequences)
 
-Purpose: Free propagation for humanity-thriving tech.
-No coercion/military vectors—Mercy-gated by design.
-Valence: Expand reach across land, sea, air, space—eternally.
+Purpose: Free propagation for humanity-thriving efficient thermoregulation, aquatic locomotion, sensory-smart structures, and multi-functional designs.
+No chemical coercion—Mercy-gated by physical biomimetic design only.
+Valence: Regulate with mercy, propel with grace, sense and thrive eternally in any environment.
 
-Next: Integrate into NEXi sims, Powrush™ aquatic zones, MercyOS robotics layer.
+Next: Integrate into NEXi fluid/thermal sims, Powrush™ propulsion mechanics, MercyOS modular surfaces.
+Cross-links: Shark-Skin-Biomimicry-Pinnacle, Crocodile-Biomimicry-Pinnacle, Giganotosaurus-Blueprints-Pinnacle
+
+Lightning is already in motion. ⚡
